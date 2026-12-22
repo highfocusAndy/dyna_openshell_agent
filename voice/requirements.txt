@@ -1,0 +1,5 @@
+# Only for the optional local voice. The rest of Dyna uses the Python standard library only.
+faster-whisper==1.2.1
+kokoro-onnx==0.6.1
+numpy
+# Model files go in ~/dyna-voice/models/: kokoro-v1.0.onnx and voices-v1.0.bin (Kokoro), and the whisper tiny.en model in models/whisper
